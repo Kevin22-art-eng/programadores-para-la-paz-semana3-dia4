@@ -1,8 +1,8 @@
 Reflexión sobre listas y participación – Semana 3 Día 4
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:kevin quintero
+Fecha:13/05/2026
+Nombre de la rama:kevin_quintero
 
 Escribe una reflexión de 6 a 8 líneas respondiendo:
 
@@ -18,4 +18,4 @@ En tu respuesta menciona al menos dos de estas ideas:
 - confianza
 - lenguaje claro
 
-Respuesta:
+Respuesta:Organizar la información comunitaria en listas claras y revisables es esencial para que todos los ciudadanos puedan comprenderla sin dificultad. La claridad de la información permite que las propuestas y mensajes se transmitan de manera sencilla y sin confusión. Además, este orden fortalece la participación ciudadana, ya que cada persona puede acceder fácilmente a los datos y sentirse parte activa del proceso. Cuando la información está bien estructurada, se promueve la transparencia y se facilita el seguimiento comunitario, porque todos pueden verificar lo que se ha discutido o acordado. De esta manera, se previene la desinformación y se construye mayor confianza
